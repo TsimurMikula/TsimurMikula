@@ -4,7 +4,8 @@ Frontend Engineer with 3.5 years of commercial experience in **TypeScript and An
 
 - 🏗️ At **Efficiently** (US construction-tech): made a Konva canvas editor 8x more responsive, helped move an Angular monolith to a layered Nx monorepo, wrote AI agent skills that automated the migration
 - 🤖 **AI-assisted development**: Claude Code, Codex, parallel git worktrees, custom skills
-- 🔒 Commercial code is private — the repos here are learning projects from The Rolling Scopes School (2022–2024)
+- 🔎 **Own project:** [job-monitor-public](https://github.com/TsimurMikula/job-monitor-public), a Python bot that finds vacancies, scores them with an LLM and sends the good ones to Telegram. Built with Claude Code, checked with tests and evals
+- 🔒 Commercial code is private. Most other repos are learning projects from The Rolling Scopes School (2022–2024)
 
 **Stack:** TypeScript · JavaScript · Angular (Signals) · NGXS · RxJS · Nx · GraphQL / Apollo · Konva · Vitest · HTML / SCSS
 
